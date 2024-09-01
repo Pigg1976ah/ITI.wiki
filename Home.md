@@ -1,4 +1,3 @@
-Welcome to the ITI wiki!
 <!DOCTYPE html>
 <html lang="es">
 <head>
